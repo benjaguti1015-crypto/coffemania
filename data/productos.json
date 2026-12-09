@@ -1,0 +1,415 @@
+{
+  "categorias": [
+    {
+      "slug": "flores-eternas",
+      "nombre": "Ramos flores eternas",
+      "orden": 1
+    },
+    {
+      "slug": "flores-naturales",
+      "nombre": "Ramos flores naturales",
+      "orden": 2
+    },
+    {
+      "slug": "box",
+      "nombre": "Box y cajitas",
+      "orden": 3
+    },
+    {
+      "slug": "desayunos",
+      "nombre": "Desayunos",
+      "orden": 4
+    },
+    {
+      "slug": "detalles",
+      "nombre": "Detalles",
+      "orden": 5
+    }
+  ],
+  "productos": [
+    {
+      "slug": "ramo-rosas-jabon-grande",
+      "nombre": "Ramo rosas de jabón grande",
+      "categoria": "flores-eternas",
+      "precio": 32990,
+      "para": null,
+      "incluye": [
+        "50 rosas eternas de jabón",
+        "Corazón de chocolates Ferrero",
+        "Corona",
+        "Base para que el ramo quede de pie",
+        "Tarjeta"
+      ],
+      "opciones": [
+        "Colores a elección"
+      ],
+      "nota": "Puede agregar globo burbuja por $3.000 o cinta.",
+      "destacado": true,
+      "orden": 1,
+      "imagenes": [
+        "/productos/ramo-rosas-jabon-grande.webp",
+        "/productos/ramo-rosas-jabon-grande-2.webp",
+        "/productos/ramo-rosas-jabon-grande-3.webp"
+      ]
+    },
+    {
+      "slug": "ramo-rosas-jabon-mediano",
+      "nombre": "Ramo rosas de jabón mediano",
+      "categoria": "flores-eternas",
+      "precio": 14990,
+      "para": null,
+      "incluye": [
+        "19 rosas eternas de jabón",
+        "Cinta",
+        "Alguna imagen",
+        "Decoración"
+      ],
+      "opciones": [
+        "Colores a elección"
+      ],
+      "nota": "Puede agregar globo burbuja por $3.000.",
+      "destacado": false,
+      "orden": 2,
+      "imagenes": [
+        "/productos/ramo-rosas-jabon-mediano.webp",
+        "/productos/ramo-rosas-jabon-mediano-2.webp",
+        "/productos/ramo-rosas-jabon-mediano-3.webp",
+        "/productos/ramo-rosas-jabon-mediano-4.webp"
+      ]
+    },
+    {
+      "slug": "ramo-3-flores",
+      "nombre": "Ramo 3 flores",
+      "categoria": "flores-naturales",
+      "precio": 14990,
+      "para": null,
+      "incluye": [
+        "2 rosas y 1 girasol, o 3 rosas",
+        "Decoración acorde",
+        "Tarjeta de dedicatoria"
+      ],
+      "opciones": [
+        "Cualquier combinación"
+      ],
+      "nota": "Puedes agregar bombones en cápsulas.",
+      "destacado": false,
+      "orden": 3,
+      "imagenes": [
+        "/productos/ramo-3-flores.webp",
+        "/productos/ramo-3-flores-2.webp",
+        "/productos/ramo-3-flores-3.webp",
+        "/productos/ramo-3-flores-4.webp"
+      ]
+    },
+    {
+      "slug": "ramo-viral-tiktok-alitas",
+      "nombre": "Ramo viral TikTok con alitas",
+      "categoria": "flores-naturales",
+      "precio": 31490,
+      "para": null,
+      "incluye": [
+        "Ramo con alas de mariposa",
+        "Ramo orgánico de 8 flores (rosas, girasoles, gerberas o lilium)",
+        "Decoración",
+        "Tarjeta de dedicatoria"
+      ],
+      "opciones": [
+        "Tipo de flores: rosas, girasoles, gerberas o lilium"
+      ],
+      "nota": "Si tienes alguna idea para agregar estas alitas, contáctanos.",
+      "destacado": true,
+      "orden": 4,
+      "imagenes": [
+        "/productos/ramo-viral-tiktok-alitas.webp",
+        "/productos/ramo-viral-tiktok-alitas-2.webp",
+        "/productos/ramo-viral-tiktok-alitas-3.webp"
+      ]
+    },
+    {
+      "slug": "ramo-10-rosas",
+      "nombre": "Ramo 10 rosas",
+      "categoria": "flores-naturales",
+      "precio": 32990,
+      "para": null,
+      "incluye": [
+        "10 rosas de cualquier color disponible",
+        "Ilusión blanca",
+        "Mariposa",
+        "Tarjeta de dedicatoria"
+      ],
+      "opciones": [
+        "Color de rosas"
+      ],
+      "nota": "Agrega chocolate, corona o peluche.",
+      "destacado": false,
+      "orden": 5,
+      "imagenes": [
+        "/productos/ramo-10-rosas.webp",
+        "/productos/ramo-10-rosas-2.webp",
+        "/productos/ramo-10-rosas-3.webp"
+      ]
+    },
+    {
+      "slug": "cajita-corazon-bombones",
+      "nombre": "Cajita corazón con bombones",
+      "categoria": "flores-naturales",
+      "precio": 31990,
+      "para": null,
+      "incluye": [
+        "Caja de corazón con bombones",
+        "Flores naturales",
+        "Tarjeta"
+      ],
+      "opciones": [],
+      "nota": null,
+      "destacado": false,
+      "orden": 6,
+      "imagenes": [
+        "/productos/cajita-corazon-bombones.webp",
+        "/productos/cajita-corazon-bombones-2.webp",
+        "/productos/cajita-corazon-bombones-3.webp"
+      ]
+    },
+    {
+      "slug": "cajita-love-con-luz",
+      "nombre": "Cajita Love con luz",
+      "categoria": "box",
+      "precio": 31990,
+      "para": null,
+      "incluye": [
+        "Caja love con vitrina transparente y letras LOVE",
+        "20 rosas con pétalos a base de jabón",
+        "8 bombones Ferrero",
+        "Luces de hada"
+      ],
+      "opciones": [],
+      "nota": null,
+      "destacado": true,
+      "orden": 7,
+      "imagenes": [
+        "/productos/cajita-love-con-luz.webp",
+        "/productos/cajita-love-con-luz-2.webp"
+      ]
+    },
+    {
+      "slug": "cajita-joyero-bombones",
+      "nombre": "Cajita joyero con bombones",
+      "categoria": "box",
+      "precio": 27990,
+      "para": null,
+      "incluye": [
+        "Caja con joyero",
+        "15 rosas",
+        "7 bombones Ferrero",
+        "Mariposas",
+        "Topper",
+        "Luz de hada",
+        "Tarjeta"
+      ],
+      "opciones": [],
+      "nota": null,
+      "destacado": false,
+      "orden": 8,
+      "imagenes": [
+        "/productos/cajita-joyero-bombones.webp",
+        "/productos/cajita-joyero-bombones-2.webp",
+        "/productos/cajita-joyero-bombones-3.webp"
+      ]
+    },
+    {
+      "slug": "ramo-corazones-chocolates",
+      "nombre": "Ramo de corazones con chocolates",
+      "categoria": "box",
+      "precio": 28990,
+      "para": null,
+      "incluye": [
+        "6 globos foil",
+        "Costa Rama",
+        "Kit Kat XL",
+        "Trencito 80 g",
+        "2 Sahnenuss",
+        "Peluche mediano",
+        "Decoración acorde y tarjeta"
+      ],
+      "opciones": [],
+      "nota": null,
+      "destacado": true,
+      "orden": 9,
+      "imagenes": [
+        "/productos/ramo-corazones-chocolates.webp",
+        "/productos/ramo-corazones-chocolates-2.webp",
+        "/productos/ramo-corazones-chocolates-3.webp",
+        "/productos/ramo-corazones-chocolates-4.webp"
+      ]
+    },
+    {
+      "slug": "ancheta-personalizada",
+      "nombre": "Ancheta personalizada",
+      "categoria": "box",
+      "precio": 11990,
+      "para": "Hombre / Mujer",
+      "incluye": [
+        "5 rosas eternas o peluche",
+        "Bombones",
+        "2 fotografías",
+        "1 globo burbuja",
+        "Tarjeta de dedicatoria"
+      ],
+      "opciones": [
+        "Rosas eternas o peluche"
+      ],
+      "nota": null,
+      "destacado": false,
+      "orden": 10,
+      "imagenes": [
+        "/productos/ancheta-personalizada.webp",
+        "/productos/ancheta-personalizada-2.webp",
+        "/productos/ancheta-personalizada-3.webp"
+      ]
+    },
+    {
+      "slug": "desayuno-aerostatico",
+      "nombre": "Desayuno aerostático",
+      "categoria": "desayunos",
+      "precio": 21990,
+      "para": "Hombre / Mujer / Niño",
+      "incluye": [
+        "1 café",
+        "1 sándwich a elección",
+        "1 jugo en botella",
+        "1 yogurt con granola o cereal",
+        "1 trozo de torta a elección",
+        "1 muffin con chips",
+        "Globo burbuja personalizado",
+        "Bandeja con decoración de globo aerostático",
+        "Tarjeta de dedicatoria"
+      ],
+      "opciones": [
+        "Sándwich a elección",
+        "Torta a elección"
+      ],
+      "nota": null,
+      "destacado": true,
+      "orden": 11,
+      "imagenes": [
+        "/productos/desayuno-aerostatico.webp",
+        "/productos/desayuno-aerostatico-2.webp",
+        "/productos/desayuno-aerostatico-3.webp"
+      ]
+    },
+    {
+      "slug": "desayuno-floral-reina",
+      "nombre": "Desayuno floral para la reina",
+      "categoria": "desayunos",
+      "precio": 28990,
+      "para": null,
+      "incluye": [
+        "1 café",
+        "1 tartaleta o pie de limón",
+        "1 sándwich a elección",
+        "1 jugo en botella",
+        "1 mix de galletas",
+        "1 mix de frutas en vaso",
+        "1 yogurt con cereal o granola",
+        "1 bombón",
+        "Arreglo floral mixto",
+        "Bandeja con decoración",
+        "Globo foil de corazón",
+        "Tarjeta de dedicatoria"
+      ],
+      "opciones": [
+        "Sándwich a elección",
+        "Tartaleta o pie de limón"
+      ],
+      "nota": null,
+      "destacado": false,
+      "orden": 12,
+      "imagenes": [
+        "/productos/desayuno-floral-reina.webp",
+        "/productos/desayuno-floral-reina-2.webp"
+      ]
+    },
+    {
+      "slug": "desayuno-para-2",
+      "nombre": "Desayuno para 2",
+      "categoria": "desayunos",
+      "precio": 25990,
+      "para": "Hombre / Mujer",
+      "incluye": [
+        "2 cafés",
+        "2 sándwich a elección",
+        "2 jugos en botella",
+        "1 mix de picoteo salado",
+        "2 muffins con chips",
+        "Bombón",
+        "Bandeja con decoración según temática",
+        "Globo burbuja",
+        "Tarjeta de dedicatoria"
+      ],
+      "opciones": [
+        "Sándwich a elección",
+        "Temática de la decoración"
+      ],
+      "nota": null,
+      "destacado": false,
+      "orden": 13,
+      "imagenes": [
+        "/productos/desayuno-para-2.webp",
+        "/productos/desayuno-para-2-2.webp"
+      ]
+    },
+    {
+      "slug": "cajita-14-febrero",
+      "nombre": "Cajita 14 de febrero",
+      "categoria": "desayunos",
+      "precio": 19990,
+      "para": "Hombre / Mujer",
+      "incluye": [
+        "Caja 14 de febrero",
+        "1 café",
+        "1 jugo",
+        "1 sándwich",
+        "1 mix jamón queso",
+        "1 yogurt con cereal o muffin",
+        "1 chocolate",
+        "1 globo",
+        "1 foto",
+        "Tarjeta"
+      ],
+      "opciones": [],
+      "nota": null,
+      "destacado": false,
+      "orden": 14,
+      "imagenes": [
+        "/productos/cajita-14-febrero.webp",
+        "/productos/cajita-14-febrero-2.webp",
+        "/productos/cajita-14-febrero-3.webp"
+      ]
+    },
+    {
+      "slug": "detalle-simple",
+      "nombre": "Detalle simple",
+      "categoria": "detalles",
+      "precio": 9990,
+      "para": "Hombre / Mujer / Niño",
+      "incluye": [
+        "1 flor real o peluche",
+        "3 bombones",
+        "Taza temática (no personalizada)",
+        "Globo de corazón",
+        "Bolsa o cajita con frase"
+      ],
+      "opciones": [
+        "Flor real o peluche"
+      ],
+      "nota": "Algo sencillo para cualquier ocasión.",
+      "destacado": false,
+      "orden": 15,
+      "imagenes": [
+        "/productos/detalle-simple.webp",
+        "/productos/detalle-simple-2.webp",
+        "/productos/detalle-simple-3.webp"
+      ]
+    }
+  ]
+}
