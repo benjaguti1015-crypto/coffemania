@@ -1,26 +1,68 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  --color-crema: #fbf6ef;
+  --color-rosa-suave: #f8dadc;
+  --color-rosa: #e8a3a8;
+  --color-rosa-fuerte: #b4555f;
+  --color-cafe: #5a3e2b;
+  --color-cafe-claro: #8a6a52;
+  --color-salvia: #9db8a8;
+  --color-salvia-oscuro: #4f6f5e;
+  --color-kraft: #d9b48a;
+  --color-tinta: #3b2a1e;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-serif: var(--font-playfair);
+  --font-script: var(--font-great-vibes);
+  --font-display: var(--font-cormorant);
+  --font-sans: var(--font-montserrat);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-crema);
+  color: var(--color-tinta);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+/* Etiquetas en MAYÚSCULAS espaciadas, como "NUESTRA PRESENTACIÓN" del catálogo */
+.etiqueta {
+  font-family: var(--font-cormorant), serif;
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  font-weight: 600;
+}
+
+/* Tarjeta tipo polaroid */
+.polaroid {
+  background: #fff;
+  padding: 0.6rem 0.6rem 1rem;
+  box-shadow: 0 10px 25px -12px rgb(90 62 43 / 0.35), 0 2px 6px rgb(90 62 43 / 0.08);
+}
+
+/* Cinta adhesiva sobre las polaroids */
+.cinta::before {
+  content: "";
+  position: absolute;
+  top: -0.7rem;
+  left: 50%;
+  width: 5.5rem;
+  height: 1.4rem;
+  transform: translateX(-50%) rotate(-3deg);
+  background: rgb(232 222 196 / 0.85);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.08);
+  z-index: 1;
+}
+
+/* Fondo acuarela suave */
+.acuarela {
+  background:
+    radial-gradient(40rem 22rem at 10% 10%, rgb(232 163 168 / 0.35), transparent 60%),
+    radial-gradient(30rem 20rem at 90% 20%, rgb(255 255 255 / 0.45), transparent 60%),
+    radial-gradient(35rem 25rem at 60% 100%, rgb(217 180 138 / 0.25), transparent 60%),
+    var(--color-rosa-suave);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-rosa-fuerte);
+  outline-offset: 2px;
 }

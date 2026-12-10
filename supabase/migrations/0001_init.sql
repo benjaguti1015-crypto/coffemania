@@ -1,7 +1,30 @@
 -- Coffemania y detalles · esquema inicial
--- Ejecutar en Supabase → SQL Editor (o `supabase db push`).
+-- Ejecutar completo en Supabase → SQL Editor.
+--
+-- ⚠️  PASO 0 · LIMPIEZA TOTAL DEL PROYECTO ANTIGUO
+-- Borra TODO lo que haya en el esquema "public" (tablas, datos, funciones, vistas,
+-- tipos y triggers que dependan de ellas, incluso en auth.users). No tiene vuelta atrás.
+-- NO toca: usuarios de Auth ni archivos/buckets de Storage.
 
-create extension if not exists pgcrypto;
+drop schema if exists public cascade;
+create schema public;
+
+grant usage on schema public to postgres, anon, authenticated, service_role;
+grant all on schema public to postgres, service_role;
+alter default privileges in schema public grant all on tables    to postgres, anon, authenticated, service_role;
+alter default privileges in schema public grant all on functions to postgres, anon, authenticated, service_role;
+alter default privileges in schema public grant all on sequences to postgres, anon, authenticated, service_role;
+
+-- Políticas de Storage que pudieran quedar con estos nombres (re-ejecución)
+drop policy if exists "productos admin insert" on storage.objects;
+drop policy if exists "productos admin update" on storage.objects;
+drop policy if exists "productos admin delete" on storage.objects;
+drop policy if exists "pedidos admin select"   on storage.objects;
+drop policy if exists "pedidos admin delete"   on storage.objects;
+
+-- ─────────────────────────── PASO 1 · Esquema nuevo ───────────────────────────
+
+create extension if not exists pgcrypto with schema extensions;
 
 -- ─────────────────────────────── Tablas ───────────────────────────────
 
