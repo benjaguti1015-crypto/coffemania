@@ -36,16 +36,15 @@ Complétalas con los datos de **Project Settings → API**:
 
 - `NEXT_PUBLIC_SUPABASE_URL`
 - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
-- `SUPABASE_SERVICE_ROLE_KEY`: solo para el servidor. Nunca la compartas ni la subas al repo.
+- `SUPABASE_SERVICE_ROLE_KEY`: la **secret key** (`sb_secret_…`). Solo para el servidor: sin ella la tienda funciona, pero los pedidos no se guardan en el panel. Nunca la compartas ni la subas al repo.
 
 ### 3. Cargar el catálogo
 
-```bash
-npm install
-npm run seed
-```
+**Opción recomendada:** en el SQL Editor, pega y ejecuta `supabase/seed.sql`. Carga las 5 categorías, los 15 productos y las 45 fotos. Las fotos se sirven desde la web (`public/productos`) y se puede re-ejecutar sin duplicar nada.
 
-Esto sube las 15 fotos/productos de `data/productos.json` y `public/productos/`. Puedes volver a correrlo: actualiza por `slug`.
+*Alternativa:* `npm run seed`, que requiere `SUPABASE_SERVICE_ROLE_KEY` en `.env.local` y sube las fotos a Storage.
+
+Mientras Supabase no tenga productos, la tienda muestra el catálogo de `data/productos.json` como respaldo.
 
 ### 4. Crear el admin
 

@@ -83,9 +83,20 @@ async function desdeSupabase(): Promise<Catalogo> {
   };
 }
 
-/** Catálogo activo. Usa Supabase si está configurado; si no, el JSON local. */
+/**
+ * Catálogo activo. Usa Supabase si está configurado; si no, el JSON local.
+ * Si Supabase falla o aún no tiene productos (antes del seed), usa el JSON de respaldo.
+ */
 export async function getCatalogo(): Promise<Catalogo> {
-  return isSupabaseConfigured() ? desdeSupabase() : desdeJson();
+  if (!isSupabaseConfigured()) return desdeJson();
+  try {
+    const catalogo = await desdeSupabase();
+    if (catalogo.productos.length > 0) return catalogo;
+    console.warn("Supabase no tiene productos todavía: usando data/productos.json (corre supabase/seed.sql).");
+  } catch (e) {
+    console.error("No se pudo leer el catálogo de Supabase, usando data/productos.json", e);
+  }
+  return desdeJson();
 }
 
 export async function getProducto(slug: string) {
